@@ -1,0 +1,22 @@
+{
+  "name": "ai-imessage-assistant",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "AI assistant for group chats over iMessage via bridge, deployed on Vercel",
+  "scripts": {
+    "dev": "vercel dev",
+    "start": "node",
+    "lint": "eslint ."
+  },
+  "dependencies": {
+    "anthropic": "^0.27.1",
+    "axios": "^1.7.2",
+    "dotenv": "^16.4.5",
+    "mongoose": "^8.5.2"
+  },
+  "devDependencies": {
+    "eslint": "^9.7.0",
+    "vercel": "^34.2.0"
+  }
+}
